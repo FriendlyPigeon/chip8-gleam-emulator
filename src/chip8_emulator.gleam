@@ -16,7 +16,7 @@ import chip8_emulator/canvas_renderer
 import chip8_emulator/key
 
 const timer_step_ms = 16.67
-const instructions_per_second = 50.0
+const instructions_per_second = 700.0
 
 type Model {
   Model(
